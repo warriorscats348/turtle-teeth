@@ -2,11 +2,11 @@ import time
 import turtle
 screen = turtle.Screen()
 screen.setup(width=700, height=600)
-screen.bgcolor('red')
+screen.bgcolor('blue')
 turtle.tracer(0,0)
 t = turtle.Turtle()
 t.speed('fastest')
-t.color('black')
+t.color('purple')
 t.pendown()
 t.hideturtle()
 
@@ -39,7 +39,7 @@ t2.color('violet')
 t2.forward(50)
 
 for i in range(50):
-    frame(30)
+    frame(60)
     turtle.update()
     time.sleep(0.1)
     t.clear()
